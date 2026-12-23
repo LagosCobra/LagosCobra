@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello world, I'm LagosCobra 🙌
 
-<!--
-**LagosCobra/LagosCobra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer who is into street photography and skiing
 
-Here are some ideas to get you started:
+> Enjoy the process. Elixir | chess | native Hindi, fluent Danish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves calligraphy and skiing. Collecting hobbies faster than time.
+
+**What are you interested in?**
+Mostly type systems and databases.
+
+**What do you do?**
+I'm a platform engineer. Ctrl+C, Ctrl+V enthusiast. Based in Dallas.
